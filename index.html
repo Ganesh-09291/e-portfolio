@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Talla - E-Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0d0d0d; /* Very dark background */
+            color: #f0f0f0; /* Light gray text */
+        }
+        .container-section {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        .card {
+            background-color: #1a1a1a; /* Darker gray for cards */
+            border-radius: 1.5rem;
+            padding: 2.5rem; /* Slightly more padding */
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2);
+            border: 1px solid #2d2d2d; /* Subtle border */
+        }
+        .link-style {
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .link-style:hover {
+            color: #34d399; /* Emerald-400 */
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-900 text-white shadow-lg fixed top-0 w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold">Ganesh Talla</a>
+            <div class="space-x-4 hidden md:flex">
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#education" class="hover:text-blue-400 transition">Education</a>
+                <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+                <a href="#experience" class="hover:text-blue-400 transition">Experience</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobile-menu" class="fixed inset-0 bg-gray-900 bg-opacity-95 z-40 hidden flex-col items-center justify-center space-y-8 md:hidden">
+        <a href="#about" class="text-3xl hover:text-blue-400 transition" onclick="document.getElementById('mobile-menu').classList.add('hidden');">About</a>
+        <a href="#education" class="text-3xl hover:text-blue-400 transition" onclick="document.getElementById('mobile-menu').classList.add('hidden');">Education</a>
+        <a href="#skills" class="text-3xl hover:text-blue-400 transition" onclick="document.getElementById('mobile-menu').classList.add('hidden');">Skills</a>
+        <a href="#experience" class="text-3xl hover:text-blue-400 transition" onclick="document.getElementById('mobile-menu').classList.add('hidden');">Experience</a>
+        <a href="#contact" class="text-3xl hover:text-blue-400 transition" onclick="document.getElementById('mobile-menu').classList.add('hidden');">Contact</a>
+    </div>
+
+
+    <main class="container mx-auto px-6 mt-20">
+        <!-- Personal Statement/About Section -->
+        <section id="about" class="container-section text-center">
+            <div class="max-w-4xl mx-auto">
+                <!-- Replace this URL with the URL of your animated profile picture -->
+                <img src="https://placehold.co/150x150/1e293b/e2e8f0?text=Ganesh" alt="Ganesh's Profile Picture" class="rounded-full mx-auto mb-6 border-4 border-blue-400">
+                <h1 class="text-5xl font-bold mb-4">Ganesh Talla</h1>
+                <p class="text-lg text-gray-400 mb-8">Student | Full Stack Developer</p>
+                <div class="card">
+                    <h2 class="text-3xl font-semibold mb-4 text-blue-400">Personal Statement / Reflection</h2>
+                    <p class="text-gray-300 leading-relaxed">
+                        A passionate and results-driven B.Tech student in Computer Science and Engineering from IIIT Sri City. With a strong foundation in full-stack development and Data Structures & Algorithms (DSA), I am dedicated to creating impactful and efficient solutions. My hands-on experience includes developing a web-based rental platform, 'Rent Ease', and an internship at Infosys where I applied my skills in Java. I am always eager to learn and grow my skills to solve real-world problems.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="container-section">
+            <h2 class="text-4xl font-bold mb-8 text-center text-blue-400">Education</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Education Item 1 -->
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-2">B.Tech in Computer Science and Engineering</h3>
+                    <p class="text-gray-400 mb-2">Indian Institute of Information Technology (IIIT) Sri City</p>
+                    <p class="text-gray-400 mb-4">Batch: 2023 - 2027</p>
+                    <ul class="list-disc list-inside text-gray-300">
+                        <li>CGPA: 7.9</li>
+                        <li>Relevant coursework: e.g., Data Structures, Algorithms, Web Development.</li>
+                        <li>Honors: e.g., Dean's List, Cum Laude.</li>
+                    </ul>
+                </div>
+                <!-- Education Item 2 has been removed -->
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="container-section">
+            <h2 class="text-4xl font-bold mb-8 text-center text-blue-400">Skills</h2>
+            <div class="card">
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Technical Skills -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-3">Technical</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><i class="fas fa-code mr-2 text-blue-400"></i>Programming Languages: C, Java, SQL</li>
+                            <li><i class="fas fa-laptop-code mr-2 text-blue-400"></i>Full Stack Development</li>
+                            <li><i class="fas fa-database mr-2 text-blue-400"></i>Databases: SQL</li>
+                            <li><i class="fas fa-cloud mr-2 text-blue-400"></i>Cloud: AWS, Google Cloud</li>
+                        </ul>
+                    </div>
+                    <!-- Soft Skills -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-3">Soft Skills</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><i class="fas fa-people-group mr-2 text-blue-400"></i>Teamwork</li>
+                            <li><i class="fas fa-handshake mr-2 text-blue-400"></i>Communication</li>
+                            <li><i class="fas fa-lightbulb mr-2 text-blue-400"></i>Problem-Solving</li>
+                            <li><i class="fas fa-hourglass-start mr-2 text-blue-400"></i>Time Management</li>
+                        </ul>
+                    </div>
+                    <!-- Tools & Platforms -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-3">Tools</h3>
+                        <ul class="space-y-2 text-gray-300">
+                            <li><i class="fas fa-git-alt mr-2 text-blue-400"></i>Git & GitHub</li>
+                            <li><i class="fas fa-code-branch mr-2 text-blue-400"></i>LeetCode</li>
+                            <li><i class="fas fa-terminal mr-2 text-blue-400"></i>VS Code</li>
+                            <li><i class="fas fa-jira mr-2 text-blue-400"></i>Jira</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience / Projects Section -->
+        <section id="experience" class="container-section">
+            <h2 class="text-4xl font-bold mb-8 text-center text-blue-400">Experience & Projects</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project Item 1 -->
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-2">Rent Ease</h3>
+                    <p class="text-gray-400 mb-2">Web Development Project</p>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        Developed a full-stack web application designed to streamline the house rental process. This platform provides users with a seamless experience to list their properties and find rentals efficiently. The project utilized my skills in **full-stack development** and **SQL**, demonstrating my ability to build functional, database-driven applications.
+                    </p>
+                    <a href="#" class="text-blue-400 hover:underline link-style"><i class="fas fa-link mr-2"></i>View Project</a>
+                </div>
+                <!-- Work Experience Item 1 -->
+                <div class="card">
+                    <h3 class="text-2xl font-semibold mb-2">Internship at Infosys</h3>
+                    <p class="text-gray-400 mb-2">Internship at Infosys</p>
+                    <ul class="list-disc list-inside text-gray-300 space-y-2">
+                        <li>Gained experience in full-stack development.</li>
+                        <li>Worked on Data Structures and Algorithms in Java.</li>
+                        <li>[Add another accomplishment here]</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Awards -->
+        <section id="achievements" class="container-section">
+            <h2 class="text-4xl font-bold mb-8 text-center text-blue-400">Achievements & Awards</h2>
+            <div class="card">
+                <ul class="list-disc list-inside text-gray-300 space-y-4">
+                    <li>Award Name, Organization, Year.</li>
+                    <li>Competition Name (e.g., Hackathon), Placing (e.g., 1st Place), Year.</li>
+                    <li>Certification Name (e.g., AWS Certified Developer), Date.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Sample of Work -->
+        <section id="samples" class="container-section">
+            <h2 class="text-4xl font-bold mb-8 text-center text-blue-400">Samples of Work</h2>
+            <div class="card">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <a href="URL_TO_RENT_EASE_REPO" class="block p-6 bg-gray-700 rounded-xl text-center hover:bg-gray-600 transition">
+                        <i class="fas fa-laptop-code text-4xl mb-2 text-blue-400"></i>
+                        <p class="text-gray-200 font-semibold mt-2">Rent Ease - Project Repository</p>
+                    </a>
+                    <a href="URL_TO_DSA_REPO" class="block p-6 bg-gray-700 rounded-xl text-center hover:bg-gray-600 transition">
+                        <i class="fas fa-code-branch text-4xl mb-2 text-blue-400"></i>
+                        <p class="text-gray-200 font-semibold mt-2">DSA Solutions - GitHub</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extracurricular & Volunteering -->
+        <section id="volunteering" class="container-section">
+            <h2 class="text-4xl font-bold mb-8 text-center text-blue-400">Extracurricular & Volunteering</h2>
+            <div class="card">
+                <ul class="list-disc list-inside text-gray-300 space-y-4">
+                    <li>Event Volunteer for university hackathons, assisting with participant registration, logistics, and on-site support.</li>
+                    <li>Served as a mentor and guide at campus tech events, providing technical assistance and helping participants with project ideas.</li>
+                    <li>Organizing Committee Member for [Name of Hackathon], contributing to planning, securing sponsorships, and coordinating event activities.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Resume & References -->
+        <section id="resume" class="container-section text-center">
+            <h2 class="text-4xl font-bold mb-8 text-blue-400">Resume & References</h2>
+            <div class="card max-w-2xl mx-auto">
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    Download my full resume for a detailed overview of my qualifications and experience. References are available upon request.
+                </p>
+                <a href="URL_TO_YOUR_RESUME.pdf" download class="inline-block bg-blue-500 text-white font-semibold py-3 px-8 rounded-full hover:bg-blue-600 transition shadow-lg">
+                    <i class="fas fa-download mr-2"></i>Download Resume
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container-section text-center">
+            <h2 class="text-4xl font-bold mb-8 text-blue-400">Contact</h2>
+            <div class="card max-w-2xl mx-auto">
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    I would love to connect! Feel free to reach out to me via email or connect with me on social media.
+                </p>
+                <div class="flex justify-center space-x-6 text-2xl mb-8">
+                    <a href="mailto:ganeshtalla66@gmail.com" class="text-gray-300 hover:text-blue-400 link-style" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com/in/yourprofile" target="_blank" class="text-gray-300 hover:text-blue-400 link-style" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/yourusername" target="_blank" class="text-gray-300 hover:text-blue-400 link-style" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com/yourhandle" target="_blank" class="text-gray-300 hover:text-blue-400 link-style" title="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-500 text-center py-6 mt-10">
+        <p>&copy; 2024 Ganesh Talla. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>
